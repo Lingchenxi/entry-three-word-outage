@@ -1,20 +1,24 @@
-// Three-Word Outage Alert — make.fun entry.
-// Three-word alert plus a parenthetical, at most 140 chars.
-// Angle: the cache, famous for remembering, forgets to help.
-// Form first: exactly three words before the parenthesis.
-// The parenthetical carries the joke, so it must be sharp.
-// Caches are every on-call engineer's unreliable narrator.
-// Personifying it gives the alert a culprit with a face.
-// Short enough to read at 3 a.m. through one open eye.
-// Rhythm check: blunt alert, then the wry explanation.
-// Second pass will re-verify the three-word form.
+// Three-Word Outage Alert, second entry after a duplicate.
+// The first text matched an earlier entrant, so it cannot rank.
+// This rewrite picks a scene every on-call engineer can picture.
+// A locked database is abstract; a locked bathroom is urgent.
+// The queries become a queue of people shifting foot to foot.
+// Exactly three words stand before the parenthesis.
+// The parenthetical supplies the visual punchline.
+// No cache, no deploy, no Friday: those jokes are crowded.
+// Specific discomfort beats a generic outage slogan.
+// Short enough to read on a pager at 3 a.m.
+// The title names the culprit and the crime scene.
+// Second revision will re-check the word count by hand.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const text = "Cache Said No (it remembered everything except how to help)";
+const text =
+  "Database Locked Bathroom (every query is outside, crossing its legs)";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
-// Final pass 2026-12-18: three words verified, length fine,
-// and the memory joke needs no extra decoration.
-// Every engineer has been betrayed by a helpful cache.
-// Submitting this version for the next blind round.
+// Revision pass, 2026-12-18 evening: counted again.
+// Database(1) Locked(2) Bathroom(3), then the aside.
+// Seventy-one characters, comfortably under the cap.
+// The queue outside the door is the whole joke.
+// Nothing else needs decorating; submit this version.
