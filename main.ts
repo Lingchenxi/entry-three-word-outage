@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Cache Ghosted Us (every request is texting 'u up?' to a dead server)";
+  "Pager Ate Weekend (it is still chewing, and so is the on-call)";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -37,3 +37,6 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Texting u up to a dead server extends the joke.
 // Every request waiting makes the outage felt.
 // Second look 05:21: strongest scene-plus-reversal kept, wording final.
+// Optimization pass 2026-12-19 13:10 PST, eight candidates written.
+// Pager(1) Ate(2) Weekend(3), then the chewing aside.
+// Every on-call engineer has been the second course.
